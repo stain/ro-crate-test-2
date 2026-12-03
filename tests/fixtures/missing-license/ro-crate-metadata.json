@@ -4,12 +4,8 @@
     {
       "@id": "ro-crate-metadata.json",
       "@type": "CreativeWork",
-      "conformsTo": {
-        "@id": "https://w3id.org/ro/crate/1.3"
-      },
-      "about": {
-        "@id": "./"
-      }
+      "conformsTo": {"@id": "https://w3id.org/ro/crate/1.3"},
+      "about": {"@id": "./"}
     },
     {
       "@id": "./",
@@ -17,16 +13,40 @@
       "name": "TV shopping list",
       "description": "Like the hello world example, but without a licence: it MUST fail validation.",
       "datePublished": "2026-12-03",
-      "conformsTo": {
-        "@id": "https://stain.github.io/ro-crate-test-2/dev"
-      }
+      "conformsTo": {"@id": "https://stain.github.io/ro-crate-test-2/dev"},
+      "about": {"@id": "#create"},
+      "mentions": {"@id": "#watch"},
+      "hasPart": [{"@id": "shopping-list.txt"}]
+    },
+    {
+      "@id": "#create",
+      "@type": "CreateAction",
+      "result": {"@id": "shopping-list.txt"}
+    },
+    {
+      "@id": "#watch",
+      "@type": "WatchAction",
+      "object": {"@id": "#programme"}
+    },
+    {
+      "@id": "#programme",
+      "@type": "TVSeries",
+      "name": "Example TV programme"
+    },
+    {
+      "@id": "shopping-list.txt",
+      "@type": ["File", "DigitalDocument"],
+      "name": "Shopping list",
+      "encodingFormat": "text/plain"
+    },
+    {
+      "@id": "http://spdx.org/licenses/Apache-2.0",
+      "@type": "CreativeWork",
+      "name": "Apache License 2.0"
     },
     {
       "@id": "https://stain.github.io/ro-crate-test-2/dev",
-      "@type": [
-        "CreativeWork",
-        "Profile"
-      ],
+      "@type": ["CreativeWork", "Profile"],
       "name": "Hello, development version"
     }
   ]

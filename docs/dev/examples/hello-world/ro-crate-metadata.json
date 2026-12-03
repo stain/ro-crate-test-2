@@ -11,10 +11,34 @@
       "@id": "./",
       "@type": "Dataset",
       "name": "TV shopping list",
-      "description": "A minimal example of a shopping list made while watching a TV programme.",
+      "description": "A fictional example of a shopping list made while watching a TV programme.",
       "datePublished": "2026-12-03",
       "license": {"@id": "http://spdx.org/licenses/Apache-2.0"},
-      "conformsTo": {"@id": "https://stain.github.io/ro-crate-test-2/dev"}
+      "conformsTo": {"@id": "https://stain.github.io/ro-crate-test-2/dev"},
+      "about": {"@id": "#create"},
+      "mentions": {"@id": "#watch"},
+      "hasPart": [{"@id": "shopping-list.txt"}]
+    },
+    {
+      "@id": "#create",
+      "@type": "CreateAction",
+      "result": {"@id": "shopping-list.txt"}
+    },
+    {
+      "@id": "#watch",
+      "@type": "WatchAction",
+      "object": {"@id": "#programme"}
+    },
+    {
+      "@id": "#programme",
+      "@type": "TVSeries",
+      "name": "Example TV programme"
+    },
+    {
+      "@id": "shopping-list.txt",
+      "@type": ["File", "DigitalDocument"],
+      "name": "Shopping list",
+      "encodingFormat": "text/plain"
     },
     {
       "@id": "http://spdx.org/licenses/Apache-2.0",

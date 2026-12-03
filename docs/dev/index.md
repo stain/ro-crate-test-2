@@ -21,9 +21,21 @@ signposting:
 # Hello
 
 Hello is a draft RO-Crate profile for shopping lists made while watching TV
-programmes, such as Traitor. This first draft describes only the
-[root data entity](shapes/Root.md); it does not yet define the structure of
-shopping lists or programmes.
+programmes, such as Traitor. The [root data entity](shapes/Root.md) links
+a [list creation action](shapes/CreateAction.md), its
+[shopping list](shapes/ShoppingList.md), and a
+[watching action](shapes/WatchAction.md) whose object is a
+[TV series](shapes/TVSeries.md) or [episode](shapes/TVEpisode.md).
+
+The actions are separate schema.org `CreateAction` and `WatchAction`
+entities. This draft does not require timestamps or validate that the
+actions overlap. Authors should include the list created by the action in
+the root dataset's `hasPart`; the machine-actionable rules do not compare
+the two references.
+
+The generated SHACL applies the specified types to every value of the
+root's `about`, `mentions` and `hasPart`, every list creation `result`, and
+every watching action `object`, not just to one qualifying value.
 
 The [Profile Crate](profile/ro-crate-metadata.json) contains the
 machine-actionable rules. See the [terms](../terms/index.md) and the

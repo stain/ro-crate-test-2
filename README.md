@@ -1,7 +1,8 @@
 # Hello
 
 Hello is a draft RO-Crate profile for shopping lists made while watching TV
-programmes, such as Traitor. Its initial requirements cover the root dataset.
+programmes, such as Traitor. Its draft requirements cover a shopping list,
+its creation and a separate action of watching a TV series or episode.
 
 - Home page: <https://stain.github.io/ro-crate-test-2/>, listing versions and
   terms (published from `docs/` on GitHub Pages)
