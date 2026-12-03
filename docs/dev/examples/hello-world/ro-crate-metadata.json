@@ -10,21 +10,21 @@
     {
       "@id": "./",
       "@type": "Dataset",
-      "name": "Hello world",
-      "description": "The smallest RO-Crate that follows this profile.",
+      "name": "TV shopping list",
+      "description": "A minimal example of a shopping list made while watching a TV programme.",
       "datePublished": "2026-12-03",
-      "license": {"@id": "http://spdx.org/licenses/CC0-1.0"},
-      "conformsTo": {"@id": "https://example.org/TODO-profile/dev"}
+      "license": {"@id": "http://spdx.org/licenses/Apache-2.0"},
+      "conformsTo": {"@id": "https://stain.github.io/ro-crate-test-2/dev"}
     },
     {
-      "@id": "http://spdx.org/licenses/CC0-1.0",
+      "@id": "http://spdx.org/licenses/Apache-2.0",
       "@type": "CreativeWork",
-      "name": "Creative Commons Zero v1.0 Universal"
+      "name": "Apache License 2.0"
     },
     {
-      "@id": "https://example.org/TODO-profile/dev",
+      "@id": "https://stain.github.io/ro-crate-test-2/dev",
       "@type": ["CreativeWork", "Profile"],
-      "name": "TODO: profile name, development version"
+      "name": "Hello, development version"
     }
   ]
 }

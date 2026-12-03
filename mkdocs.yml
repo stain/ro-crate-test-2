@@ -1,7 +1,6 @@
-# TODO: set the profile's name, description and repository (see DEVELOPMENT.md, "Starting a new profile")
-site_name: RO-Crate profile template
-site_description: A template for RO-Crate profiles with MASP rules, SHACL shapes and mkdocs
-# repo_url: https://github.com/<owner>/<repository>
+site_name: Hello
+site_description: An RO-Crate profile for shopping lists made while watching TV programmes
+repo_url: https://github.com/stain/ro-crate-test-2
 theme:
   name: readthedocs
   custom_dir: overrides
@@ -19,13 +18,11 @@ nav:
 extra:
   # Read by scripts/release.py and scripts/check_release.py (see DEVELOPMENT.md).
   profile:
-    # TODO: the base of the profile's IRIs, ending in "/": the w3id namespace once
-    # registered, such as https://w3id.org/<profile>/, until then the GitHub Pages URL.
+    # TODO: replace this temporary GitHub Pages base with a w3id namespace before release.
     # Versions are <base><version>, the development version <base>dev, and terms
     # <base>terms#<Name>.
-    base: https://example.org/TODO-profile/
-    # TODO: a short name, used for the SHACL folders and by rocrate-validator
-    token: TODO-profile
+    base: https://stain.github.io/ro-crate-test-2/
+    token: hello
 plugins:
   - search
   - mermaid2:

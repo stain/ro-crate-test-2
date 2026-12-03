@@ -1,6 +1,7 @@
-# TODO: profile name
+# Hello
 
-TODO: one paragraph on what this RO-Crate profile is for.
+Hello is an RO-Crate profile for shopping lists made while watching TV
+programmes, such as Traitor. Its development version is a minimal draft.
 
 The profile is identified by its version: a crate that follows it lists the
 version's IRI in `conformsTo`. Released versions never change; terms are

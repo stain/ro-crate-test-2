@@ -1,38 +1,34 @@
 ---
 # The profile's metadata, from which the Profile Crate is generated
 profile:
-  name: "TODO: profile name"
-  description: "TODO: one sentence on which RO-Crates follow this profile."
+  name: "Hello"
+  description: "An RO-Crate profile for shopping lists made while watching TV programmes."
   license: {id: "http://spdx.org/licenses/Apache-2.0", name: Apache License 2.0}
   authors:
-    - {name: "TODO: name", id: "https://orcid.org/TODO"}
+    - {name: "Joe Bloggs", id: "https://orcid.org/0000-0002-1825-0097"}
 date: 2026-12-03
 version: dev
 status: draft
-permalink: https://example.org/TODO-profile/dev
+permalink: https://stain.github.io/ro-crate-test-2/dev
 signposting:
   - {rel: describedby, href: profile/ro-crate-metadata.json, type: application/ld+json, profile: 'https://w3id.org/ro/crate'}
-  - {rel: cite-as, href: 'https://example.org/TODO-profile/dev'}
+  - {rel: cite-as, href: 'https://stain.github.io/ro-crate-test-2/dev'}
   - {rel: license, href: 'http://spdx.org/licenses/Apache-2.0'}
   - {rel: type, href: 'https://schema.org/CreativeWork'}
   - {rel: type, href: 'https://schema.org/AboutPage'}
 ---
 
-# TODO: profile name
+# Hello
 
-This page is the placeholder for the profile's specification, in its
-development version. See `DEVELOPMENT.md` in the repository for how to start
-a profile from the template.
+Hello is a draft RO-Crate profile for shopping lists made while watching TV
+programmes, such as Traitor. This first draft describes only the
+[root data entity](shapes/Root.md); it does not yet define the structure of
+shopping lists or programmes.
 
-It will hold:
+The [Profile Crate](profile/ro-crate-metadata.json) contains the
+machine-actionable rules. See the [terms](../terms/index.md) and the
+[hello-world example](examples/hello-world/ro-crate-metadata.json).
 
-* the profile's name, authors and licence (the version, status and permalink
-  are shown from the front matter above);
-* links to its Profile Crate (`profile/ro-crate-metadata.json`), the
-  Profile Crate's preview and the rules generated from its MASP rules;
-* the specification text, with requirement levels (MUST, SHOULD, MAY), and
-  links to the shapes that state them precisely, such as the
-  [root data entity](shapes/Root.md);
-* the terms it uses, from the profile's [terms](../terms/index.md) and from
-  external vocabularies and standards;
-* example RO-Crates, in `examples/<name>/`.
+Joe Bloggs is the profile author. The supplied ORCID
+`0000-0002-1825-0097` is an intentional example identifier.
+TODO: replace or remove this example ORCID before the first release.
