@@ -8,13 +8,15 @@ theme:
 # (the build workflow copies them into the site)
 exclude_docs: |
   */examples/**/*.md
+  */entities/*.md
+# Entity pages are shown inside the specification by this hook, where it has
+# the line <!-- entities -->
+hooks:
+  - hooks/entities.py
 extra_css:
   - stylesheets/extra.css
-# Released versions are not in the navigation: the home page lists them.
-nav:
-  - Home: index.md
-  - Development version: dev/index.md
-  - Terms: terms/index.md
+# The navigation menu is in docs/.nav.yml and docs/<version>/.nav.yml
+# (awesome-nav plugin), so released versions are picked up automatically.
 extra:
   # Read by scripts/release.py and scripts/check_release.py (see DEVELOPMENT.md).
   profile:
@@ -25,6 +27,7 @@ extra:
     token: hello
 plugins:
   - search
+  - awesome-nav
   - mermaid2:
       version: '12.2.0'
       arguments:

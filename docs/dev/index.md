@@ -20,12 +20,14 @@ signposting:
 
 # Hello
 
+## Overview
+
 Hello is a draft RO-Crate profile for shopping lists made while watching TV
-programmes, such as Traitor. The [root data entity](shapes/Root.md) links
-a [list creation action](shapes/CreateAction.md), its
-[shopping list](shapes/ShoppingList.md), and a
-[watching action](shapes/WatchAction.md) whose object is a
-[TV series](shapes/TVSeries.md) or [episode](shapes/TVEpisode.md).
+programmes, such as Traitor. The [root data entity](entities/Root.md) links
+a [list creation action](entities/CreateAction.md), its
+[shopping list](entities/ShoppingList.md), and a
+[watching action](entities/WatchAction.md) whose object is a
+[TV series](entities/TVSeries.md) or [episode](entities/TVEpisode.md).
 
 The actions are separate schema.org `CreateAction` and `WatchAction`
 entities. This draft does not require timestamps or validate that the
@@ -37,9 +39,15 @@ The generated SHACL applies the specified types to every value of the
 root's `about`, `mentions` and `hasPart`, every list creation `result`, and
 every watching action `object`, not just to one qualifying value.
 
-The [Profile Crate](profile/ro-crate-metadata.json) contains the
-machine-actionable rules. See the [terms](../terms/index.md) and the
+## Requirements
+
+Each kind of entity's requirements are listed below. The same
+machine-actionable rules are in the
+[Profile Crate](profile/ro-crate-metadata.json). See also the
+[terms](../terms/index.md) and the
 [hello-world example](examples/hello-world/ro-crate-metadata.json).
+
+<!-- entities -->
 
 Joe Bloggs is the profile author. The supplied ORCID
 `0000-0002-1825-0097` is an intentional example identifier.
