@@ -1,0 +1,12 @@
+# The site's navigation menu. Entity pages and released versions are picked up
+# by the patterns, so they need no entry of their own.
+nav:
+  - Home: index.md
+  - dev
+  - Released versions:
+      - glob: "[0-9]*"
+        ignore_no_matches: true
+  - Terms: terms/index.md
+sort:
+  # Released versions, newest first.
+  direction: desc

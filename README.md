@@ -6,8 +6,8 @@ its creation and a separate action of watching a TV series or episode.
 
 - Home page: <https://stain.github.io/ro-crate-test-2/>, listing versions and
   terms (published from `docs/` on GitHub Pages)
-- Development version: [`docs/dev/`](docs/dev/index.md), with its shapes in
-  [`docs/dev/shapes/`](docs/dev/shapes/) and the generated
+- Development version: [`docs/dev/`](docs/dev/index.md), with its entity
+  requirements in [`docs/dev/entities/`](docs/dev/entities/) and the generated
   [Profile Crate](docs/dev/profile/ro-crate-metadata.json)
 - Terms: [`docs/terms/`](docs/terms/ro-crate-metadata.json)
 - Author: Joe Bloggs (the supplied ORCID
