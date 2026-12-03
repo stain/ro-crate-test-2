@@ -17,17 +17,17 @@
         "@id": "https://w3id.org/ro/crate/1.3"
       },
       "about": {
-        "@id": "https://example.org/TODO-profile/terms"
+        "@id": "https://stain.github.io/ro-crate-test-2/terms"
       }
     },
     {
-      "@id": "https://example.org/TODO-profile/terms",
+      "@id": "https://stain.github.io/ro-crate-test-2/terms",
       "@type": [
         "Dataset",
         "DefinedTermSet"
       ],
-      "name": "TODO: profile name terms",
-      "description": "Terms defined by the TODO profile. Their identifiers do not depend on the profile's version.",
+      "name": "Hello terms",
+      "description": "Terms defined by the Hello profile. Their identifiers do not depend on the profile's version.",
       "datePublished": "2026-12-03",
       "license": {
         "@id": "http://spdx.org/licenses/Apache-2.0"

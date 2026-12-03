@@ -8,9 +8,8 @@ root: true
 The root data entity of an RO-Crate that follows this profile: the dataset
 the crate describes.
 
-This is the "hello world" shape of the template. Change it, and add a file
-like this one in `shapes/` for each kind of entity the profile has
-requirements for (see "Writing shapes" in `DEVELOPMENT.md`).
+This first draft specifies only the root dataset; it does not yet define
+requirements for individual shopping lists or programmes.
 
 ## Properties
 
